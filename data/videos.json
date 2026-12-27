@@ -18,6 +18,12 @@
         "source": "https://player.vimeo.com/progressive_redirect/playback/1224281110/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&log_user=0&signature=43c6b9bb37610fc1389c709017d7dff3c52c641d3d4eae56ff923e9b120a7dbb"
     },
     {
+        "slug": "elite",
+        "name": "The Elite: Army Rangers Trailer",
+        "cover": "elite.jpg",
+        "source": "https://player.vimeo.com/progressive_redirect/playback/1258182870/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&log_user=0&signature=b19ac51cb47b1886cc1b1600c019da962d43ec44dd9a67c57bf448e6095dbb4d"
+    },
+    {
         "slug": "devilinsilver",
         "name": "The Terror: Devil In Silver Trailer",
         "cover": "devilinsiler.jpg",
@@ -36,18 +42,6 @@
         "source": "https://player.vimeo.com/progressive_redirect/playback/1224280934/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&log_user=0&signature=6df8d23c3beeb721ec92d054a82eb766ba4536f6b2fc3ba9ebaf64b7d8489cee"
     },
     {
-        "slug": "elite",
-        "name": "The Elite: Army Rangers Trailer",
-        "cover": "elite.jpg",
-        "source": "https://player.vimeo.com/progressive_redirect/playback/1258182870/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&log_user=0&signature=b19ac51cb47b1886cc1b1600c019da962d43ec44dd9a67c57bf448e6095dbb4d"
-    },
-    {
-        "slug": "nickels",
-        "name": "Nickels Trailer",
-        "cover": "nickels.jpg",
-        "source": "https://player.vimeo.com/progressive_redirect/playback/1224280876/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&log_user=0&signature=fa722a719611fc56f95947b3ad483a5fd3700824bca40d70e0e0579a6c367101"
-    },
-    {
         "slug": "kuukuuremix",
         "name": "Kuu Kuu Harajuku Theme Remix",
         "cover": "kuukuu.jpg",
@@ -58,6 +52,12 @@
         "name": "Baby Shark's Big Movie Trailer",
         "cover": "babyshark.jpg",
         "source": "https://player.vimeo.com/progressive_redirect/playback/924718310/rendition/1080p/file.mp4?loc=external&log_user=0&signature=18ad02ae80dd5c2033a787f24a85b7125bbe689aebd46415709a248f523a9f1c"
+    },
+    {
+        "slug": "nickels",
+        "name": "Nickels Trailer",
+        "cover": "nickels.jpg",
+        "source": "https://player.vimeo.com/progressive_redirect/playback/1224280876/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&log_user=0&signature=fa722a719611fc56f95947b3ad483a5fd3700824bca40d70e0e0579a6c367101"
     },
     {
         "slug": "12monkeys",
