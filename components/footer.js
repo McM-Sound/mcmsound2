@@ -41,6 +41,11 @@ function Footer() {
         </svg>
         </a>
 
+        {/* Hidden link to the site editor: blends into the background. */}
+        <a href="/edit" className={styles.editLink} aria-label="Editor" rel="nofollow">
+          π
+        </a>
+
         <div className={styles.footerRight}>
           <Image
             src="/unions/freelancers-union.png"
