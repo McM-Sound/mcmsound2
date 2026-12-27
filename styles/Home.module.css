@@ -84,11 +84,7 @@
   max-width: var(--max-width);
 }
 
-.footerIcon {
-  opacity: 0.3;
-}
-
-/* Union badges sit to the left of the M on the right side of the footer. */
+/* Union badges on the right side of the footer. */
 .footerRight {
   display: flex;
   align-items: center;

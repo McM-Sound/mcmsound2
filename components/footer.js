@@ -58,13 +58,6 @@ function Footer() {
             height={40}
             className={styles.unionBadge}
           />
-          <Image
-            src="mcm-icon.svg"
-            alt="McM Sound Logo"
-            width={25}
-            height={25}
-            className={styles.footerIcon}
-            />
         </div>
       </div>
       {showModal &&
