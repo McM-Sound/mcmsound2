@@ -1,21 +1,21 @@
 [
     {
-        "slug": "trustme",
-        "name": "Trust Me I'm A Doctor Trailer",
-        "cover": "trustme.jpg",
-        "source": "https://player.vimeo.com/progressive_redirect/playback/1224281110/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&log_user=0&signature=43c6b9bb37610fc1389c709017d7dff3c52c641d3d4eae56ff923e9b120a7dbb"
-    },
-    {
         "slug": "beast",
         "name": "The Beast Trailer",
         "cover": "beast.jpg",
         "source": "https://player.vimeo.com/progressive_redirect/playback/1224280874/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&log_user=0&signature=562fa8a604bb4291ff01141803ac2bba9cf919d4d536798f05f88dc3d09eaa3b"
     },
     {
-        "slug": "thesun",
-        "name": "The Sun Never Sets Trailer",
-        "cover": "thesun.jpg",
-        "source": "https://player.vimeo.com/progressive_redirect/playback/1224280934/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&log_user=0&signature=6df8d23c3beeb721ec92d054a82eb766ba4536f6b2fc3ba9ebaf64b7d8489cee"
+        "slug": "tedan",
+        "name": "Ted Animated Trailer",
+        "cover": "tedan.jpg",
+        "source": "https://player.vimeo.com/progressive_redirect/playback/1258182871/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&log_user=0&signature=bb37062264953d42bd18ec6885e9e458267cc86e7e604995c2d478733215f1ba"
+    },
+    {
+        "slug": "trustme",
+        "name": "Trust Me I'm A Doctor Trailer",
+        "cover": "trustme.jpg",
+        "source": "https://player.vimeo.com/progressive_redirect/playback/1224281110/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&log_user=0&signature=43c6b9bb37610fc1389c709017d7dff3c52c641d3d4eae56ff923e9b120a7dbb"
     },
     {
         "slug": "devilinsilver",
@@ -30,6 +30,18 @@
         "source": "https://player.vimeo.com/progressive_redirect/playback/1224280875/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&log_user=0&signature=a0fa5de66f32ea226ef54fb64713c7a25061be143ca9a96da5242be891c1fc75"
     },
     {
+        "slug": "thesun",
+        "name": "The Sun Never Sets Trailer",
+        "cover": "thesun.jpg",
+        "source": "https://player.vimeo.com/progressive_redirect/playback/1224280934/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&log_user=0&signature=6df8d23c3beeb721ec92d054a82eb766ba4536f6b2fc3ba9ebaf64b7d8489cee"
+    },
+    {
+        "slug": "elite",
+        "name": "The Elite: Army Rangers Trailer",
+        "cover": "elite.jpg",
+        "source": "https://player.vimeo.com/progressive_redirect/playback/1258182870/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&log_user=0&signature=b19ac51cb47b1886cc1b1600c019da962d43ec44dd9a67c57bf448e6095dbb4d"
+    },
+    {
         "slug": "nickels",
         "name": "Nickels Trailer",
         "cover": "nickels.jpg",
@@ -42,16 +54,22 @@
         "source": "https://player.vimeo.com/progressive_redirect/playback/433824343/rendition/1080p/file.mp4?loc=external&log_user=0&signature=8112b6fd0d54bd9e28d4dba801877c8cdfd0435db1c257d131534b62a622ba99"
     },
     {
+        "slug": "babyshark",
+        "name": "Baby Shark's Big Movie Trailer",
+        "cover": "babyshark.jpg",
+        "source": "https://player.vimeo.com/progressive_redirect/playback/924718310/rendition/1080p/file.mp4?loc=external&log_user=0&signature=18ad02ae80dd5c2033a787f24a85b7125bbe689aebd46415709a248f523a9f1c"
+    },
+    {
         "slug": "12monkeys",
         "name": "12 Monkeys Trailer",
         "cover": "12monkeys.jpg",
         "source": "https://player.vimeo.com/progressive_redirect/playback/433823987/rendition/1080p/file.mp4?loc=external&log_user=0&signature=11eafc104e4109482fa3df5d06def79408a81cc9eaccb2b3153b2933a1c41d0c"
     },
     {
-        "slug": "babyshark",
-        "name": "Baby Shark's Big Movie Trailer",
-        "cover": "babyshark.jpg",
-        "source": "https://player.vimeo.com/progressive_redirect/playback/924718310/rendition/1080p/file.mp4?loc=external&log_user=0&signature=18ad02ae80dd5c2033a787f24a85b7125bbe689aebd46415709a248f523a9f1c"
+        "slug": "rain",
+        "name": "The Rainmaker Season 2 Trailer",
+        "cover": "rain.jpg",
+        "source": "https://player.vimeo.com/progressive_redirect/playback/1258182872/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&log_user=0&signature=558d410f262b9a8c1ab9e121f1d40540174c53bffc309a59610e1d65f26eaae4"
     },
     {
         "slug": "ykms1",
