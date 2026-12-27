@@ -41,13 +41,31 @@ function Footer() {
         </svg>
         </a>
 
-        <Image
-          src="mcm-icon.svg"
-          alt="McM Sound Logo"
-          width={25}
-          height={25}
-          className={styles.footerIcon}
+        <div className={styles.footerRight}>
+          <Image
+            src="/unions/freelancers-union.png"
+            alt="Proud member of Freelancers Union"
+            title="Freelancers Union"
+            width={40}
+            height={40}
+            className={styles.unionBadge}
           />
+          <Image
+            src="/unions/psa.png"
+            alt="Member of the Professional Sound Alliance"
+            title="Professional Sound Alliance"
+            width={38}
+            height={40}
+            className={styles.unionBadge}
+          />
+          <Image
+            src="mcm-icon.svg"
+            alt="McM Sound Logo"
+            width={25}
+            height={25}
+            className={styles.footerIcon}
+            />
+        </div>
       </div>
       {showModal &&
         <Modal onClose={() => setShowModal(false)} className={styles.techModal}>

@@ -78,6 +78,7 @@
   display: flex;
   flex-direction: row;
   justify-content: space-between;
+  align-items: center;
   gap: 2em;
   width: 100%;
   max-width: var(--max-width);
@@ -85,6 +86,19 @@
 
 .footerIcon {
   opacity: 0.3;
+}
+
+/* Union badges sit to the left of the M on the right side of the footer. */
+.footerRight {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.unionBadge {
+  height: 40px;
+  width: auto;
+  opacity: 0.9;
 }
 
 .techIcon {
