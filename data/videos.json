@@ -1,13 +1,13 @@
 [
     {
         "slug": "beast",
-        "name": "The Beast | Hail to the Chief Trailer",
+        "name": "The Beast Redband Trailer",
         "cover": "beast.jpg",
         "source": "https://player.vimeo.com/progressive_redirect/playback/1258185178/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&log_user=0&signature=19c6ee31f32fb181a328609f566d3f2f60706ed55b998a734ba198bb80baa247"
     },
     {
         "slug": "tedan",
-        "name": "Ted Animated Trailer",
+        "name": "Ted Animated Redband Trailer",
         "cover": "tedan.jpg",
         "source": "https://player.vimeo.com/progressive_redirect/playback/1258182871/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&log_user=0&signature=bb37062264953d42bd18ec6885e9e458267cc86e7e604995c2d478733215f1ba"
     },
@@ -19,7 +19,7 @@
     },
     {
         "slug": "devilinsilver",
-        "name": "The Terror - Devil In Silver Trailer",
+        "name": "The Terror: Devil In Silver Trailer",
         "cover": "devilinsiler.jpg",
         "source": "https://player.vimeo.com/progressive_redirect/playback/1200930848/rendition/1080p/file.mp4%20%281080p%29.mp4?loc=external&log_user=0&signature=e171734695cea6227528adabf248432e4637a7f4411d57db5c48226bfc101cd1"
     },
